@@ -1,0 +1,14 @@
+{
+ "version": 23,
+ "apk": "OpenRadarLite-beta-23.apk",
+ "bytes": 644887,
+ "sha256": "6821fed0fc0ba075db8a9c2788dbbb9d1be3bc4e5dce5ca63cf0b7bcd95b5f36",
+ "novedades": [
+  "Cono de detección ajustable: solo avisan los radares que entran en él, y se puede ver en el mapa.",
+  "No repite el primer aviso al hacer una rotonda.",
+  "\"Has pasado el radar\" suena antes, una sola vez y solo con radares.",
+  "El primer aviso ya no dice los metros: \"Atención, radar fijo\".",
+  "Radares de tramo: dice tu velocidad media y avisa si superas el límite.",
+  "Viajes: lista de los radares pasados, con la hora y tu velocidad."
+ ]
+}
